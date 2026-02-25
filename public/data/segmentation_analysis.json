@@ -1,62 +1,43 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Category": {
+      "Originator Molecule": {
+        "Lantus": {},
+        "Toujeo": {}
+      },
+      "Combination (Soliqua)": {},
+      "Interchangeable Biosimilar": {
+        "Semglee": {},
+        "Rezvoglar": {}
+      },
+      "Biosimilar (Basaglar)": {},
+      "Other {Private Label Products(CalRx), Unbranded Products (Insulin Glargine-yfgn), among others}": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Form": {
+      "Vials": {},
+      "Cartridge": {},
+      "Prefilled pen": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Concentration": {
+      "U-100": {},
+      "U-300": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Application": {
+      "Type 1 Diabetes": {},
+      "Type 2 Diabetes": {}
+    },
+    "By Distribution Channel": {
+      "Hospital Pharmacies": {},
+      "Retail Pharmacies": {},
+      "Online Pharmacies": {}
     },
     "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
-      },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
-      },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
+      "U.S.": {
+        "Northeast": {},
+        "Midwest": {},
+        "Southeast": {},
+        "Southwest": {},
+        "West": {}
       }
     }
   }
