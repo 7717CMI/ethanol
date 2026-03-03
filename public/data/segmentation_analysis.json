@@ -1,43 +1,62 @@
 {
   "Global": {
-    "By Product Category": {
-      "Originator Molecule": {
-        "Lantus": {},
-        "Toujeo": {}
-      },
-      "Combination (Soliqua)": {},
-      "Interchangeable Biosimilar": {
-        "Semglee": {},
-        "Rezvoglar": {}
-      },
-      "Biosimilar (Basaglar)": {},
-      "Other {Private Label Products(CalRx), Unbranded Products (Insulin Glargine-yfgn), among others}": {}
+    "By Type": {
+      "Denatured Ethanol": {},
+      "Completely Denatured Ethanol (CDE)": {},
+      "Specially Denatured Ethanol (SDE)": {},
+      "Undenatured Ethanol": {}
     },
-    "By Form": {
-      "Vials": {},
-      "Cartridge": {},
-      "Prefilled pen": {}
-    },
-    "By Concentration": {
-      "U-100": {},
-      "U-300": {}
+    "By Source": {
+      "Natural": {
+        "Sugarcane": {},
+        "Corn": {},
+        "Wheat": {},
+        "Barley": {},
+        "Potatoes": {},
+        "Cassava": {}
+      },
+      "Synthetic": {
+        "Ethylene": {},
+        "Petroleum-based feedstocks": {}
+      }
     },
     "By Application": {
-      "Type 1 Diabetes": {},
-      "Type 2 Diabetes": {}
+      "Fuel & Fuel Additives": {
+        "Gasoline Blending (e.g., E10, E15, E85)": {},
+        "Ethanol as Primary Fuel (Flex-fuel vehicles)": {}
+      },
+      "Industrial Solvents": {
+        "Paints and Coatings": {},
+        "Cleaning Agents": {}
+      },
+      "Alcoholic Beverages (Spirits, Wine, Beer)": {},
+      "Pharmaceutical": {
+        "Disinfectants and Antiseptics": {},
+        "Drug Solvents": {}
+      },
+      "Cosmetics and Personal Care": {
+        "Fragrances": {},
+        "Hair Sprays": {},
+        "Lotions and Creams": {}
+      },
+      "Others (Chemical Intermediates etc.)": {}
+    },
+    "By Purity Grade": {
+      "Fuel-Grade Ethanol": {},
+      "Industrial-Grade Ethanol": {},
+      "Pharmaceutical-Grade Ethanol": {},
+      "Food-Grade Ethanol": {}
     },
     "By Distribution Channel": {
-      "Hospital Pharmacies": {},
-      "Retail Pharmacies": {},
-      "Online Pharmacies": {}
+      "Direct Sales": {},
+      "Distributors & Traders": {}
     },
     "By Region": {
-      "U.S.": {
-        "Northeast": {},
-        "Midwest": {},
-        "Southeast": {},
-        "Southwest": {},
-        "West": {}
+      "India": {
+        "North India": {},
+        "South India": {},
+        "West India": {},
+        "East India": {}
       }
     }
   }
